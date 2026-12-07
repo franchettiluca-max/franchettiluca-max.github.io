@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informativa sulla privacy dell'app Lavatrice Facile.">
+  <title>Privacy Policy – Lavatrice Facile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.65;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 24px;
+      color: #263238;
+      background: #f7f9fc;
+    }
+    h1, h2 { color: #17649a; }
+    a { color: #17649a; }
+    section {
+      background: white;
+      padding: 18px;
+      margin: 16px 0;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Informativa sulla Privacy – Lavatrice Facile</h1>
+<p><strong>Ultimo aggiornamento:</strong> 7 dicembre 2026</p>
+
+<section>
+<h2>1. Titolare del trattamento e contatti</h2>
+<p>
+L'applicazione Lavatrice Facile è sviluppata e gestita da
+<strong>LUCA Franchetti</strong>.
+</p>
+<p>
+Per informazioni, richieste o comunicazioni relative alla privacy
+è possibile contattare il titolare all'indirizzo:
+<a href="mailto:supporto.sviluppatore@gmail.com">supporto.sviluppatore@gmail.com</a>.
+</p>
+</section>
+
+<section>
+<h2>2. Funzionamento dell'applicazione</h2>
+<p>
+Lavatrice Facile aiuta l'utente a distinguere i capi di abbigliamento
+in base al colore, per facilitare la suddivisione del bucato.
+</p>
+<p>
+L'app non richiede la creazione di un account, non prevede
+registrazioni e non utilizza un database online per il suo
+funzionamento principale.
+</p>
+</section>
+
+<section>
+<h2>3. Fotocamera e immagini dei capi</h2>
+<p>
+L'app può utilizzare la fotocamera del dispositivo per inquadrare
+e analizzare il colore dei capi di abbigliamento.
+</p>
+<p>
+L'analisi del colore viene effettuata direttamente sul dispositivo.
+Le immagini acquisite dalla fotocamera non vengono inviate
+dal funzionamento di riconoscimento a server esterni e non vengono
+salvate dall'app.
+</p>
+<p>
+La fotocamera viene utilizzata per la funzionalità richiesta
+dall'utente. L'app può inoltre utilizzare il flash del dispositivo,
+se disponibile, per migliorare l'illuminazione.
+</p>
+</section>
+
+<section>
+<h2>4. Pubblicità e servizi Google AdMob</h2>
+<p>
+L'applicazione mostra annunci pubblicitari tramite
+Google Mobile Ads SDK (Google AdMob).
+</p>
+<p>
+Per fornire, misurare e migliorare gli annunci e prevenire attività
+fraudolente, Google e i suoi partner possono raccogliere e trattare
+dati relativi al dispositivo e all'utilizzo degli annunci.
+Questi dati possono includere:
+</p>
+<ul>
+  <li>indirizzo IP e informazioni ricavate dalla connessione;</li>
+  <li>identificativi pubblicitari e altri identificativi del dispositivo;</li>
+  <li>informazioni sul dispositivo e sul sistema operativo;</li>
+  <li>interazioni con gli annunci;</li>
+  <li>dati diagnostici e informazioni tecniche.</li>
+</ul>
+<p>
+Il trattamento dei dati da parte di Google e degli eventuali partner
+avviene secondo le rispettive informative e condizioni.
+</p>
+<p>
+Per maggiori informazioni:
+<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa sulla privacy di Google</a>.
+</p>
+</section>
+
+<section>
+<h2>5. Consenso e preferenze pubblicitarie</h2>
+<p>
+Dove richiesto dalla normativa applicabile, l'app utilizza il sistema
+di gestione del consenso di Google (User Messaging Platform – UMP)
+per consentire all'utente di esprimere e modificare le proprie
+preferenze relative alla pubblicità e al trattamento dei dati.
+</p>
+<p>
+Le preferenze possono essere consultate o modificate dalla sezione
+Privacy dell'applicazione, tramite il pulsante dedicato.
+</p>
+</section>
+
+<section>
+<h2>6. Connessione Internet</h2>
+<p>
+Le funzionalità principali di riconoscimento del colore sono
+progettate per funzionare senza connessione Internet.
+La connessione può essere utilizzata per il caricamento degli
+annunci pubblicitari e per la gestione del consenso.
+</p>
+<p>
+In assenza di connessione, il banner pubblicitario potrebbe
+non essere visualizzato.
+</p>
+</section>
+
+<section>
+<h2>7. Conservazione e sicurezza dei dati</h2>
+<p>
+Le immagini utilizzate per il riconoscimento non vengono salvate
+dall'applicazione né trasmesse a server esterni per tale funzione.
+</p>
+<p>
+I dati trattati dai servizi pubblicitari di Google sono gestiti
+secondo le politiche di conservazione e sicurezza stabilite
+da Google e dagli eventuali partner coinvolti.
+</p>
+<p>
+Le eventuali comunicazioni inviate all'indirizzo di assistenza
+sono conservate per il tempo necessario a gestire la richiesta
+e gli eventuali obblighi applicabili.
+</p>
+</section>
+
+<section>
+<h2>8. Diritti degli utenti</h2>
+<p>
+Nei casi previsti dalla normativa applicabile, l'utente può
+esercitare i propri diritti in materia di protezione dei dati
+personali, tra cui accesso, rettifica, cancellazione,
+limitazione e opposizione al trattamento.
+</p>
+<p>
+Le richieste possono essere inviate a:
+<a href="mailto:supporto.sviluppatore@gmail.com">supporto.sviluppatore@gmail.com</a>.
+</p>
+<p>
+Resta fermo il diritto di proporre reclamo all'autorità
+di controllo competente, in Italia il
+<a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener noreferrer">Garante per la protezione dei dati personali</a>.
+</p>
+</section>
+
+<section>
+<h2>9. Modifiche all'informativa</h2>
+<p>
+La presente informativa può essere aggiornata in caso di modifiche
+all'applicazione, ai servizi utilizzati o alla normativa applicabile.
+La versione aggiornata sarà pubblicata su questa pagina.
+</p>
+</section>
+
+<section>
+<h2>10. Contatti</h2>
+<p>
+Per qualsiasi domanda relativa alla presente informativa:
+</p>
+<p>
+<strong>LUCA Franchetti</strong><br>
+Email: <a href="mailto:supporto.sviluppatore@gmail.com">supporto.sviluppatore@gmail.com</a>
+</p>
+</section>
+
+</body>
+</html>
